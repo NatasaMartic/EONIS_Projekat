@@ -1,0 +1,740 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\GiftShopApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\mappingprofiles\\ordermappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\mappingprofiles\\ordermappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\mappingprofiles\\productmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\mappingprofiles\\productmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\service\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\service\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\service\\interface\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\service\\interface\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\dtos\\orderdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\dtos\\orderdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\AppData\\Local\\Temp\\oz2r15mw..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\dtos\\userupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\dtos\\userupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\controllers\\filescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\controllers\\filescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\AppData\\Local\\Temp\\ehljontz..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\data\\storecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\data\\storecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Migrations\\20251018235441_ConcurrencyAndMoneyTweaks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GiftShopApi\\Migrations\\20251018235441_ConcurrencyAndMoneyTweaks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\giftshopapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\giftshopapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\service\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\service\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\service\\interface\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\service\\interface\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\dtos\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\dtos\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\service\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\service\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\service\\interface\\icartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\service\\interface\\icartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Migrations\\20251018230112_AddCartAndCartItemEntities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GiftShopApi\\Migrations\\20251018230112_AddCartAndCartItemEntities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\entities\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\entities\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\entities\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\entities\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\dtos\\shoppingcartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\dtos\\shoppingcartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\dtos\\cartitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\dtos\\cartitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\service\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\service\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\service\\interface\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\service\\interface\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|c:\\users\\user\\source\\repos\\giftshopapi\\giftshopapi\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9561270-FF63-4F82-84D2-B1D0FA9F6806}|GiftShopApi\\GiftShopApi.csproj|solutionrelative:giftshopapi\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Migrations\\20251018013036_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GiftShopApi\\Migrations\\20251018013036_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\AppData\\Local\\Temp\\ehljontz..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\AppData\\Local\\Temp\\ehljontz..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|ResultFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\AppData\\Local\\Temp\\oz2r15mw..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\AppData\\Local\\Temp\\oz2r15mw..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|ResultFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderMappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\MappingProfiles\\OrderMappingProfile.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\MappingProfiles\\OrderMappingProfile.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\MappingProfiles\\OrderMappingProfile.cs",
+              "RelativeToolTip": "GiftShopApi\\MappingProfiles\\OrderMappingProfile.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T23:51:47.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PaymentsController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Controllers\\PaymentsController.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\Controllers\\PaymentsController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Controllers\\PaymentsController.cs",
+              "RelativeToolTip": "GiftShopApi\\Controllers\\PaymentsController.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAAAcwCMAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T23:58:14.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Program.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Program.cs",
+              "RelativeToolTip": "GiftShopApi\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T01:29:41.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\appsettings.json",
+              "RelativeDocumentMoniker": "GiftShopApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\appsettings.json",
+              "RelativeToolTip": "GiftShopApi\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-18T01:28:44.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Service\\Interface\\IOrderService.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\Service\\Interface\\IOrderService.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Service\\Interface\\IOrderService.cs",
+              "RelativeToolTip": "GiftShopApi\\Service\\Interface\\IOrderService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T23:56:47.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Service\\OrderService.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\Service\\OrderService.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Service\\OrderService.cs",
+              "RelativeToolTip": "GiftShopApi\\Service\\OrderService.cs",
+              "ViewState": "AQIAAMQAAAAAAAAAAAAcwNEAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T23:57:14.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "GiftShopApi\\Controllers\\OrdersController.cs",
+              "ViewState": "AQIAACkAAAAAAAAAAAAcwDgAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T23:57:48.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductMappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\MappingProfiles\\ProductMappingProfile.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\MappingProfiles\\ProductMappingProfile.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\MappingProfiles\\ProductMappingProfile.cs",
+              "RelativeToolTip": "GiftShopApi\\MappingProfiles\\ProductMappingProfile.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAAABsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T12:24:02.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrderDtos.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\DTOs\\OrderDtos.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\DTOs\\OrderDtos.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\DTOs\\OrderDtos.cs",
+              "RelativeToolTip": "GiftShopApi\\DTOs\\OrderDtos.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAcwCAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T23:55:39.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Entities\\OrderItem.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\Entities\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Entities\\OrderItem.cs",
+              "RelativeToolTip": "GiftShopApi\\Entities\\OrderItem.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T01:27:05.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Entities\\Order.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\Entities\\Order.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Entities\\Order.cs",
+              "RelativeToolTip": "GiftShopApi\\Entities\\Order.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T01:26:37.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "GiftShopApi\\Controllers\\UsersController.cs",
+              "ViewState": "AQIAABcAAAAAAAAAAAAmwC4AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T22:41:18.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "GiftShopApi\\Controllers\\AuthController.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAE8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T23:34:25.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\DTOs\\UserUpdateDto.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\DTOs\\UserUpdateDto.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\DTOs\\UserUpdateDto.cs",
+              "RelativeToolTip": "GiftShopApi\\DTOs\\UserUpdateDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T23:24:33.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\DTOs\\UserDto.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\DTOs\\UserDto.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\DTOs\\UserDto.cs",
+              "RelativeToolTip": "GiftShopApi\\DTOs\\UserDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T23:24:11.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SQLQuery2.sql ",
+              "DocumentMoniker": "C:\\Users\\User\\AppData\\Local\\Temp\\oz2r15mw..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\oz2r15mw..sql",
+              "ToolTip": "SQLQuery2.sql *",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-19T13:34:42.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Controllers\\CartController.cs",
+              "RelativeToolTip": "GiftShopApi\\Controllers\\CartController.cs",
+              "ViewState": "AQIAAE0AAAAAAAAAAAAcwGkAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T23:11:28.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FilesController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Controllers\\FilesController.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\Controllers\\FilesController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Controllers\\FilesController.cs",
+              "RelativeToolTip": "GiftShopApi\\Controllers\\FilesController.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAowDcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T17:43:56.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "GiftShopApi\\Controllers\\ProductController.cs",
+              "ViewState": "AQIAAD0AAAAAAAAAAAAAAFwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T12:29:03.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "GiftShopApi\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "GiftShopApi\\Properties\\launchSettings.json",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAkwBQAAAAGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-19T13:24:36.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SQLQuery1.sql ",
+              "DocumentMoniker": "C:\\Users\\User\\AppData\\Local\\Temp\\ehljontz..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\ehljontz..sql",
+              "ToolTip": "SQLQuery1.sql *",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-19T13:14:09.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "StoreContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Data\\StoreContext.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\Data\\StoreContext.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Data\\StoreContext.cs",
+              "RelativeToolTip": "GiftShopApi\\Data\\StoreContext.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAADwvzIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T01:28:06.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20251018235441_ConcurrencyAndMoneyTweaks.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Migrations\\20251018235441_ConcurrencyAndMoneyTweaks.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\Migrations\\20251018235441_ConcurrencyAndMoneyTweaks.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Migrations\\20251018235441_ConcurrencyAndMoneyTweaks.cs",
+              "RelativeToolTip": "GiftShopApi\\Migrations\\20251018235441_ConcurrencyAndMoneyTweaks.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T23:54:42.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Service\\Interface\\IAuthService.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\Service\\Interface\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Service\\Interface\\IAuthService.cs",
+              "RelativeToolTip": "GiftShopApi\\Service\\Interface\\IAuthService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T23:30:46.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Entities\\Product.cs",
+              "RelativeToolTip": "GiftShopApi\\Entities\\Product.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T01:26:09.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Service\\AuthService.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\Service\\AuthService.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Service\\AuthService.cs",
+              "RelativeToolTip": "GiftShopApi\\Service\\AuthService.cs",
+              "ViewState": "AQIAAFAAAAAAAAAAAAAmwG4AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T23:31:11.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "GiftShopApi.http",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\GiftShopApi.http",
+              "RelativeDocumentMoniker": "GiftShopApi\\GiftShopApi.http",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\GiftShopApi.http",
+              "RelativeToolTip": "GiftShopApi\\GiftShopApi.http",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-10-18T23:31:50.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AuthResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\DTOs\\AuthResponseDto.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\DTOs\\AuthResponseDto.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\DTOs\\AuthResponseDto.cs",
+              "RelativeToolTip": "GiftShopApi\\DTOs\\AuthResponseDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T23:22:38.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\DTOs\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "GiftShopApi\\DTOs\\LoginDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T23:22:16.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\DTOs\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\DTOs\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\DTOs\\RegisterDto.cs",
+              "RelativeToolTip": "GiftShopApi\\DTOs\\RegisterDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T23:21:48.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CartService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Service\\CartService.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\Service\\CartService.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Service\\CartService.cs",
+              "RelativeToolTip": "GiftShopApi\\Service\\CartService.cs",
+              "ViewState": "AQIAADAAAAAAAAAAAAAAABkAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T23:08:00.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ICartService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Service\\Interface\\ICartService.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\Service\\Interface\\ICartService.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Service\\Interface\\ICartService.cs",
+              "RelativeToolTip": "GiftShopApi\\Service\\Interface\\ICartService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T23:07:34.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "20251018230112_AddCartAndCartItemEntities.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Migrations\\20251018230112_AddCartAndCartItemEntities.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\Migrations\\20251018230112_AddCartAndCartItemEntities.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Migrations\\20251018230112_AddCartAndCartItemEntities.cs",
+              "RelativeToolTip": "GiftShopApi\\Migrations\\20251018230112_AddCartAndCartItemEntities.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T23:01:12.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Entities\\CartItem.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\Entities\\CartItem.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Entities\\CartItem.cs",
+              "RelativeToolTip": "GiftShopApi\\Entities\\CartItem.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T22:59:07.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Entities\\Cart.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\Entities\\Cart.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Entities\\Cart.cs",
+              "RelativeToolTip": "GiftShopApi\\Entities\\Cart.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T22:58:39.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ShoppingCartDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\DTOs\\ShoppingCartDto.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\DTOs\\ShoppingCartDto.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\DTOs\\ShoppingCartDto.cs",
+              "RelativeToolTip": "GiftShopApi\\DTOs\\ShoppingCartDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T22:57:17.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "CartItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\DTOs\\CartItemDto.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\DTOs\\CartItemDto.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\DTOs\\CartItemDto.cs",
+              "RelativeToolTip": "GiftShopApi\\DTOs\\CartItemDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T22:56:48.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Service\\ProductService.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\Service\\ProductService.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Service\\ProductService.cs",
+              "RelativeToolTip": "GiftShopApi\\Service\\ProductService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAABDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T12:20:25.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Service\\Interface\\IProductService.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\Service\\Interface\\IProductService.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Service\\Interface\\IProductService.cs",
+              "RelativeToolTip": "GiftShopApi\\Service\\Interface\\IProductService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T12:19:46.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\DTOs\\ProductDto.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\DTOs\\ProductDto.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\DTOs\\ProductDto.cs",
+              "RelativeToolTip": "GiftShopApi\\DTOs\\ProductDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T12:14:12.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Entities\\User.cs",
+              "RelativeToolTip": "GiftShopApi\\Entities\\User.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T01:25:36.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "20251018013036_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Migrations\\20251018013036_InitialCreate.cs",
+              "RelativeDocumentMoniker": "GiftShopApi\\Migrations\\20251018013036_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\Migrations\\20251018013036_InitialCreate.cs",
+              "RelativeToolTip": "GiftShopApi\\Migrations\\20251018013036_InitialCreate.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T01:30:36.951Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+@GiftShopApi_HostAddress = http://localhost:5136
+
+GET {{GiftShopApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

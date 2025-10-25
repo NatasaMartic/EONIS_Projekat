@@ -1,0 +1,77 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\wwwroot\\uploads\\08b70e1471d54a3fb3894fb34dbd386a.jpg",
+      "PackagePath": "staticwebassets\\uploads\\08b70e1471d54a3fb3894fb34dbd386a.jpg"
+    },
+    {
+      "Id": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\wwwroot\\uploads\\48edf750a0714c4fa94f993a0a693832.jpeg",
+      "PackagePath": "staticwebassets\\uploads\\48edf750a0714c4fa94f993a0a693832.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\wwwroot\\uploads\\5f5fd4bcc2b241eab64aeed24fbff774.jpeg",
+      "PackagePath": "staticwebassets\\uploads\\5f5fd4bcc2b241eab64aeed24fbff774.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\wwwroot\\uploads\\62374a58d73a4468931318186129f220.png",
+      "PackagePath": "staticwebassets\\uploads\\62374a58d73a4468931318186129f220.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\wwwroot\\uploads\\683561dedb6a41bba42a486e60417a9d.png",
+      "PackagePath": "staticwebassets\\uploads\\683561dedb6a41bba42a486e60417a9d.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\wwwroot\\uploads\\8ca5f859bccc42a0b8623fa34c4362ad.jpg",
+      "PackagePath": "staticwebassets\\uploads\\8ca5f859bccc42a0b8623fa34c4362ad.jpg"
+    },
+    {
+      "Id": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\wwwroot\\uploads\\9a49dfbcb2d64b679869690e84137000.jpeg",
+      "PackagePath": "staticwebassets\\uploads\\9a49dfbcb2d64b679869690e84137000.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\wwwroot\\uploads\\a7e5c85bcdc94450b0c68442e72410f0.jpeg",
+      "PackagePath": "staticwebassets\\uploads\\a7e5c85bcdc94450b0c68442e72410f0.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\wwwroot\\uploads\\a83b741f7e30492ab2dbcd59d22c8cfe.jpg",
+      "PackagePath": "staticwebassets\\uploads\\a83b741f7e30492ab2dbcd59d22c8cfe.jpg"
+    },
+    {
+      "Id": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\wwwroot\\uploads\\adfd271bb0a24b458313e9bd819657e5.png",
+      "PackagePath": "staticwebassets\\uploads\\adfd271bb0a24b458313e9bd819657e5.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\wwwroot\\uploads\\c74a7d15bcb04e0a980226391d8d603c.png",
+      "PackagePath": "staticwebassets\\uploads\\c74a7d15bcb04e0a980226391d8d603c.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\wwwroot\\uploads\\cadaeee31ac3486596bdd5c7ef23cfa9.jpeg",
+      "PackagePath": "staticwebassets\\uploads\\cadaeee31ac3486596bdd5c7ef23cfa9.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\wwwroot\\uploads\\e372a99fd48547b493d957a6ab676bee.jpg",
+      "PackagePath": "staticwebassets\\uploads\\e372a99fd48547b493d957a6ab676bee.jpg"
+    },
+    {
+      "Id": "C:\\Users\\User\\source\\repos\\GiftShopApi\\GiftShopApi\\wwwroot\\uploads\\e796cc4e3e204ca09b8bc4600b7af810.png",
+      "PackagePath": "staticwebassets\\uploads\\e796cc4e3e204ca09b8bc4600b7af810.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.GiftShopApi.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.GiftShopApi.props",
+      "PackagePath": "build\\GiftShopApi.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.GiftShopApi.props",
+      "PackagePath": "buildMultiTargeting\\GiftShopApi.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.GiftShopApi.props",
+      "PackagePath": "buildTransitive\\GiftShopApi.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
